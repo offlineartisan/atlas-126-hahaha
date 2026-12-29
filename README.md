@@ -1,10 +1,16 @@
 # atlas-126-hahaha
 
-Pedal-style tempo-synced stutter/beat-repeat & tape-stop — hold the treadle to roll on grid
+**Treadle roll** · Latch, bend and roll a captured beat.
+
+![Atlas 126 Treadle roll CLAP editor with Pedal, Brake, Speed and Width controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [starzonmyarmz/hahaha](https://github.com/starzonmyarmz/hahaha) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Pedal-style tempo-synced stutter/beat-repeat & tape-stop — hold the treadle to roll on grid
 
 ## Download (Linux & macOS CLAP)
 
